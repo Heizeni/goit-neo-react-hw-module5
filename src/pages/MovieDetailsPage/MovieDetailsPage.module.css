@@ -1,0 +1,81 @@
+.page {
+  padding: 32px;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #ececec;
+  transition: background-color 0.2s ease;
+}
+
+.backLink:hover,
+.backLink:focus {
+  background-color: #dddddd;
+}
+
+.card {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.image {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.info {
+  flex: 1;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.subtitle {
+  margin-top: 20px;
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.text {
+  line-height: 1.5;
+  color: #333333;
+}
+
+.additionalInfo {
+  margin-bottom: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.additionalTitle {
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.additionalList {
+  display: flex;
+  gap: 16px;
+}
+
+.additionalLink {
+  font-weight: 600;
+  color: #1e90ff;
+}
+
+.active {
+  color: #e63946;
+}
+
+.message {
+  font-size: 18px;
+  color: #d62828;
+}
